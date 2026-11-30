@@ -2,15 +2,15 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [coopTilleuls/hydra-mcp-bridge](https://github.com/coopTilleuls/hydra-mcp-bridge) - A Hydra MCP bridge for agentic tool discovery (today)
-- [api-platform/jsonld](https://github.com/api-platform/jsonld) - [READ ONLY] API Platform JSON-LD component (2 days ago)
-- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (2 days ago)
+- [coopTilleuls/hydra-mcp-bridge](https://github.com/coopTilleuls/hydra-mcp-bridge) - A Hydra MCP bridge for agentic tool discovery (1 day ago)
+- [api-platform/jsonld](https://github.com/api-platform/jsonld) - [READ ONLY] API Platform JSON-LD component (3 days ago)
+- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (3 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [coopTilleuls/hydra-mcp-bridge](https://github.com/coopTilleuls/hydra-mcp-bridge) ([eval-data-2026-11-29](https://github.com/coopTilleuls/hydra-mcp-bridge/releases/tag/eval-data-2026-11-29), today) - A Hydra MCP bridge for agentic tool discovery
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0), 1 day ago) - The Symfony PHP framework
-- [api-platform/api-platform](https://github.com/api-platform/api-platform) ([v10.0.6](https://github.com/api-platform/api-platform/releases/tag/v10.0.6), 5 days ago) - 🕸️ Create REST and GraphQL APIs, scaffold Jamstack webapps, stream changes in real-time.
+- [coopTilleuls/hydra-mcp-bridge](https://github.com/coopTilleuls/hydra-mcp-bridge) ([eval-data-2026-11-29](https://github.com/coopTilleuls/hydra-mcp-bridge/releases/tag/eval-data-2026-11-29), 1 day ago) - A Hydra MCP bridge for agentic tool discovery
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0), 2 days ago) - The Symfony PHP framework
+- [api-platform/api-platform](https://github.com/api-platform/api-platform) ([v10.0.6](https://github.com/api-platform/api-platform/releases/tag/v10.0.6), 6 days ago) - 🕸️ Create REST and GraphQL APIs, scaffold Jamstack webapps, stream changes in real-time.
 
 #### 📜 My recent [blog posts](https://soyuka.me)
 
