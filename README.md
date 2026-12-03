@@ -2,19 +2,19 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [api-platform/validator](https://github.com/api-platform/validator) - [READ ONLY] API Platform Validator component (1 day ago)
-- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (1 day ago)
-- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (1 day ago)
+- [api-platform/hydra](https://github.com/api-platform/hydra) - [READ ONLY] API Platform Hydra component (today)
+- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (today)
+- [api-platform/laravel](https://github.com/api-platform/laravel) - [READ ONLY] API Platform for Laravel (today)
 
 #### 🔭 Latest releases I've contributed to
 
-- [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.7](https://github.com/dunglas/mercure/releases/tag/v1.1.7), 1 day ago) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
-- [coopTilleuls/hydra-mcp-bridge](https://github.com/coopTilleuls/hydra-mcp-bridge) ([eval-data-2026-11-29](https://github.com/coopTilleuls/hydra-mcp-bridge/releases/tag/eval-data-2026-11-29), 3 days ago) - A Hydra MCP bridge for agentic tool discovery
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0), 4 days ago) - The Symfony PHP framework
+- [api-platform/core](https://github.com/api-platform/core) ([v5.1.0-alpha.1](https://github.com/api-platform/core/releases/tag/v5.1.0-alpha.1), today) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [php/frankenphp](https://github.com/php/frankenphp) ([v1.14.1](https://github.com/php/frankenphp/releases/tag/v1.14.1), today) - 🧟 The modern PHP app server
+- [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.7](https://github.com/dunglas/mercure/releases/tag/v1.1.7), 2 days ago) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
 
 #### 📜 My recent [blog posts](https://soyuka.me)
 
-- [My Symfony AI Agent Calls Its Own MCP Tools](https://soyuka.me/my-symfony-ai-agent-calls-its-own-mcp-tools/) (1 week ago)
+- [My Symfony AI Agent Calls Its Own MCP Tools](https://soyuka.me/my-symfony-ai-agent-calls-its-own-mcp-tools/) (2 weeks ago)
 - [Authenticating an MCP Server to an External API](https://soyuka.me/authenticating-an-mcp-server-to-an-external-api/) (2 weeks ago)
 - [Recording a 2006 car nav boot animation with an oscilloscope](https://soyuka.me/recording-a-2006-car-nav-boot-animation-with-an-oscilloscope/) (2 weeks ago)
 - [Reverse Engineering an Undocumented Binary Format to SQL](https://soyuka.me/reverse-engineering-a-binary-format-to-sql/) (1 month ago)
