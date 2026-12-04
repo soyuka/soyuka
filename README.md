@@ -2,15 +2,15 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [api-platform/hydra](https://github.com/api-platform/hydra) - [READ ONLY] API Platform Hydra component (today)
-- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (today)
-- [api-platform/laravel](https://github.com/api-platform/laravel) - [READ ONLY] API Platform for Laravel (today)
+- [api-platform/validator](https://github.com/api-platform/validator) - [READ ONLY] API Platform Validator component (1 day ago)
+- [soyuka/garage](https://github.com/soyuka/garage) - Soyuka&#39;s garage through an MCP service  (1 day ago)
+- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [api-platform/core](https://github.com/api-platform/core) ([v5.1.0-alpha.1](https://github.com/api-platform/core/releases/tag/v5.1.0-alpha.1), today) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
-- [php/frankenphp](https://github.com/php/frankenphp) ([v1.14.1](https://github.com/php/frankenphp/releases/tag/v1.14.1), today) - 🧟 The modern PHP app server
-- [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.7](https://github.com/dunglas/mercure/releases/tag/v1.1.7), 2 days ago) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
+- [api-platform/core](https://github.com/api-platform/core) ([v5.1.0-alpha.1](https://github.com/api-platform/core/releases/tag/v5.1.0-alpha.1), 1 day ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [php/frankenphp](https://github.com/php/frankenphp) ([v1.14.1](https://github.com/php/frankenphp/releases/tag/v1.14.1), 1 day ago) - 🧟 The modern PHP app server
+- [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.7](https://github.com/dunglas/mercure/releases/tag/v1.1.7), 3 days ago) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
 
 #### 📜 My recent [blog posts](https://soyuka.me)
 
