@@ -8,9 +8,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [symfony/php-ext-deepclone](https://github.com/symfony/php-ext-deepclone) ([v0.8.14](https://github.com/symfony/php-ext-deepclone/releases/tag/v0.8.14), today) - Export any serializable PHP values as pure arrays - accelerator for Symfony&#39;s DeepCloner
 - [api-platform/core](https://github.com/api-platform/core) ([v5.0.11](https://github.com/api-platform/core/releases/tag/v5.0.11), 1 day ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 - [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.8](https://github.com/dunglas/mercure/releases/tag/v1.1.8), 1 day ago) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
-- [php/frankenphp](https://github.com/php/frankenphp) ([v1.14.1](https://github.com/php/frankenphp/releases/tag/v1.14.1), 2 days ago) - 🧟 The modern PHP app server
 
 #### 📜 My recent [blog posts](https://soyuka.me)
 
