@@ -2,15 +2,15 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [api-platform/jsonld](https://github.com/api-platform/jsonld) - [READ ONLY] API Platform JSON-LD component (2 days ago)
-- [api-platform/validator](https://github.com/api-platform/validator) - [READ ONLY] API Platform Validator component (2 days ago)
-- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (2 days ago)
+- [api-platform/graphql](https://github.com/api-platform/graphql) - [READ ONLY] API Platform GraphQL component (today)
+- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (today)
+- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (today)
 
 #### 🔭 Latest releases I've contributed to
 
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), today) - The Symfony PHP framework
 - [api-platform/core](https://github.com/api-platform/core) ([v5.0.13](https://github.com/api-platform/core/releases/tag/v5.0.13), 2 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 - [soyuka/rigol-dho804](https://github.com/soyuka/rigol-dho804) ([firmware-00.01.05.00.02](https://github.com/soyuka/rigol-dho804/releases/tag/firmware-00.01.05.00.02), 2 days ago) - Agentic use of the rigol dho804
-- [symfony/php-ext-deepclone](https://github.com/symfony/php-ext-deepclone) ([v0.8.14](https://github.com/symfony/php-ext-deepclone/releases/tag/v0.8.14), 5 days ago) - Export any serializable PHP values as pure arrays - accelerator for Symfony&#39;s DeepCloner
 
 #### 📜 My recent [blog posts](https://soyuka.me)
 
