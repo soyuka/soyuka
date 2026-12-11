@@ -2,15 +2,15 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [api-platform/graphql](https://github.com/api-platform/graphql) - [READ ONLY] API Platform GraphQL component (today)
 - [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (today)
-- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (today)
+- [api-platform/graphql](https://github.com/api-platform/graphql) - [READ ONLY] API Platform GraphQL component (1 day ago)
+- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), today) - The Symfony PHP framework
-- [api-platform/core](https://github.com/api-platform/core) ([v5.0.13](https://github.com/api-platform/core/releases/tag/v5.0.13), 2 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
-- [soyuka/rigol-dho804](https://github.com/soyuka/rigol-dho804) ([firmware-00.01.05.00.02](https://github.com/soyuka/rigol-dho804/releases/tag/firmware-00.01.05.00.02), 2 days ago) - Agentic use of the rigol dho804
+- [api-platform/core](https://github.com/api-platform/core) ([v5.1.0-beta.1](https://github.com/api-platform/core/releases/tag/v5.1.0-beta.1), today) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), 1 day ago) - The Symfony PHP framework
+- [soyuka/rigol-dho804](https://github.com/soyuka/rigol-dho804) ([firmware-00.01.05.00.02](https://github.com/soyuka/rigol-dho804/releases/tag/firmware-00.01.05.00.02), 3 days ago) - Agentic use of the rigol dho804
 
 #### 📜 My recent [blog posts](https://soyuka.me)
 
