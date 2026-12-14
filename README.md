@@ -2,15 +2,15 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [soyuka/garage](https://github.com/soyuka/garage) - Soyuka&#39;s garage through an MCP service  (today)
-- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (2 days ago)
-- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (2 days ago)
+- [soyuka/garage](https://github.com/soyuka/garage) - Soyuka&#39;s garage through an MCP service  (1 day ago)
+- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (3 days ago)
+- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (3 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [api-platform/core](https://github.com/api-platform/core) ([v4.3.23](https://github.com/api-platform/core/releases/tag/v4.3.23), 2 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), 3 days ago) - The Symfony PHP framework
-- [soyuka/rigol-dho804](https://github.com/soyuka/rigol-dho804) ([firmware-00.01.05.00.02](https://github.com/soyuka/rigol-dho804/releases/tag/firmware-00.01.05.00.02), 5 days ago) - Agentic use of the rigol dho804
+- [api-platform/core](https://github.com/api-platform/core) ([v4.3.23](https://github.com/api-platform/core/releases/tag/v4.3.23), 3 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), 4 days ago) - The Symfony PHP framework
+- [soyuka/rigol-dho804](https://github.com/soyuka/rigol-dho804) ([firmware-00.01.05.00.02](https://github.com/soyuka/rigol-dho804/releases/tag/firmware-00.01.05.00.02), 6 days ago) - Agentic use of the rigol dho804
 
 #### 📜 My recent [blog posts](https://soyuka.me)
 
