@@ -2,15 +2,15 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [api-platform/docs](https://github.com/api-platform/docs) - API Platform documentation (today)
 - [soyuka/pidusage](https://github.com/soyuka/pidusage) - Cross-platform process cpu % and memory usage of a PID (2 days ago)
 - [soyuka/garage](https://github.com/soyuka/garage) - Soyuka&#39;s garage through an MCP service  (3 days ago)
-- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (5 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
+- [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.9](https://github.com/dunglas/mercure/releases/tag/v1.1.9), today) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), today) - The Symfony PHP framework
 - [api-platform/core](https://github.com/api-platform/core) ([v4.4.12](https://github.com/api-platform/core/releases/tag/v4.4.12), 2 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), 6 days ago) - The Symfony PHP framework
-- [soyuka/rigol-dho804](https://github.com/soyuka/rigol-dho804) ([firmware-00.01.05.00.02](https://github.com/soyuka/rigol-dho804/releases/tag/firmware-00.01.05.00.02), 1 week ago) - Agentic use of the rigol dho804
 
 #### 📜 My recent [blog posts](https://soyuka.me)
 
