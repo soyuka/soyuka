@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [soyuka/garage](https://github.com/soyuka/garage) - Soyuka&#39;s garage through an MCP service  (today)
 - [api-platform/docs](https://github.com/api-platform/docs) - API Platform documentation (1 day ago)
 - [soyuka/pidusage](https://github.com/soyuka/pidusage) - Cross-platform process cpu % and memory usage of a PID (3 days ago)
-- [soyuka/garage](https://github.com/soyuka/garage) - Soyuka&#39;s garage through an MCP service  (4 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
