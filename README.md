@@ -22,6 +22,6 @@
 
 #### ❤️ These awesome people [sponsor me](https://github.com/sponsors/soyuka) (thank you!)
 
-- [thnxdev](https://github.com/thnxdev) (1 month ago)
 - [0x000000000000000000001](https://github.com/0x000000000000000000001) (3 months ago)
 - [daFish](https://github.com/daFish) (1 year ago)
+- [SalvadorCardona](https://github.com/SalvadorCardona) (2 years ago)
