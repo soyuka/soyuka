@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [coopTilleuls/api-to-mcp](https://github.com/coopTilleuls/api-to-mcp) - API To MCP Project (today)
 - [api-platform/website](https://github.com/api-platform/website) - The API Platform website (today)
-- [api-platform/test](https://github.com/api-platform/test) - API Platform test component (2 days ago)
-- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (2 days ago)
+- [api-platform/docs](https://github.com/api-platform/docs) - API Platform documentation (today)
 
 #### 🔭 Latest releases I've contributed to
 
