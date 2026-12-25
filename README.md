@@ -2,14 +2,14 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [coopTilleuls/api-to-mcp](https://github.com/coopTilleuls/api-to-mcp) - API To MCP Project (3 days ago)
-- [api-platform/website](https://github.com/api-platform/website) - The API Platform website (3 days ago)
-- [api-platform/docs](https://github.com/api-platform/docs) - API Platform documentation (3 days ago)
+- [coopTilleuls/api-to-mcp](https://github.com/coopTilleuls/api-to-mcp) - API To MCP Project (4 days ago)
+- [api-platform/website](https://github.com/api-platform/website) - The API Platform website (4 days ago)
+- [api-platform/docs](https://github.com/api-platform/docs) - API Platform documentation (4 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.10](https://github.com/dunglas/mercure/releases/tag/v1.1.10), 1 day ago) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
-- [api-platform/core](https://github.com/api-platform/core) ([v5.1.0](https://github.com/api-platform/core/releases/tag/v5.1.0), 5 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.10](https://github.com/dunglas/mercure/releases/tag/v1.1.10), 2 days ago) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
+- [api-platform/core](https://github.com/api-platform/core) ([v5.1.0](https://github.com/api-platform/core/releases/tag/v5.1.0), 6 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 1 week ago) - The Symfony PHP framework
 
 #### 📜 My recent [blog posts](https://soyuka.me)
