@@ -2,15 +2,15 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [api-platform/validator](https://github.com/api-platform/validator) - [READ ONLY] API Platform Validator component (1 day ago)
-- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (1 day ago)
-- [api-platform/laravel](https://github.com/api-platform/laravel) - [READ ONLY] API Platform for Laravel (1 day ago)
+- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (today)
+- [soyuka/caddy-crowdsec](https://github.com/soyuka/caddy-crowdsec) - Caddy built with the CrowdSec HTTP bouncer, reproducible release binaries with build provenance (today)
+- [coopTilleuls/api-to-mcp](https://github.com/coopTilleuls/api-to-mcp) - API To MCP Project (today)
 
 #### 🔭 Latest releases I've contributed to
 
-- [api-platform/core](https://github.com/api-platform/core) ([v5.1.1](https://github.com/api-platform/core/releases/tag/v5.1.1), 1 day ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [soyuka/caddy-crowdsec](https://github.com/soyuka/caddy-crowdsec) ([caddy-v2.11.9-crowdsec-v0.15.2](https://github.com/soyuka/caddy-crowdsec/releases/tag/caddy-v2.11.9-crowdsec-v0.15.2), today) - Caddy built with the CrowdSec HTTP bouncer, reproducible release binaries with build provenance
+- [api-platform/core](https://github.com/api-platform/core) ([v4.3.24](https://github.com/api-platform/core/releases/tag/v4.3.24), today) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 - [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.10](https://github.com/dunglas/mercure/releases/tag/v1.1.10), 6 days ago) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 1 week ago) - The Symfony PHP framework
 
 #### 📜 My recent [blog posts](https://soyuka.me)
 
