@@ -2,14 +2,14 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [api-platform/validator](https://github.com/api-platform/validator) - [READ ONLY] API Platform Validator component (today)
-- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (today)
-- [api-platform/laravel](https://github.com/api-platform/laravel) - [READ ONLY] API Platform for Laravel (today)
+- [api-platform/validator](https://github.com/api-platform/validator) - [READ ONLY] API Platform Validator component (1 day ago)
+- [api-platform/symfony](https://github.com/api-platform/symfony) - [READ ONLY] API Platform for Symfony (1 day ago)
+- [api-platform/laravel](https://github.com/api-platform/laravel) - [READ ONLY] API Platform for Laravel (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [api-platform/core](https://github.com/api-platform/core) ([v5.1.1](https://github.com/api-platform/core/releases/tag/v5.1.1), today) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
-- [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.10](https://github.com/dunglas/mercure/releases/tag/v1.1.10), 5 days ago) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
+- [api-platform/core](https://github.com/api-platform/core) ([v5.1.1](https://github.com/api-platform/core/releases/tag/v5.1.1), 1 day ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.10](https://github.com/dunglas/mercure/releases/tag/v1.1.10), 6 days ago) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 1 week ago) - The Symfony PHP framework
 
 #### 📜 My recent [blog posts](https://soyuka.me)
@@ -18,7 +18,7 @@
 - [Authenticating an MCP Server to an External API](https://soyuka.me/authenticating-an-mcp-server-to-an-external-api/) (1 month ago)
 - [Recording a 2006 car nav boot animation with an oscilloscope](https://soyuka.me/recording-a-2006-car-nav-boot-animation-with-an-oscilloscope/) (1 month ago)
 - [Reverse Engineering an Undocumented Binary Format to SQL](https://soyuka.me/reverse-engineering-a-binary-format-to-sql/) (2 months ago)
-- [Resolving IRIs to Doctrine Entities with the Object Mapper](https://soyuka.me/resolving-iris-to-doctrine-entities-with-the-object-mapper/) (2 months ago)
+- [Resolving IRIs to Doctrine Entities with the Object Mapper](https://soyuka.me/resolving-iris-to-doctrine-entities-with-the-object-mapper/) (3 months ago)
 
 #### ❤️ These awesome people [sponsor me](https://github.com/sponsors/soyuka) (thank you!)
 
