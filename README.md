@@ -2,15 +2,15 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (today)
-- [soyuka/caddy-crowdsec](https://github.com/soyuka/caddy-crowdsec) - Caddy built with the CrowdSec HTTP bouncer, reproducible release binaries with build provenance (today)
-- [coopTilleuls/api-to-mcp](https://github.com/coopTilleuls/api-to-mcp) - API To MCP Project (today)
+- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (1 day ago)
+- [soyuka/caddy-crowdsec](https://github.com/soyuka/caddy-crowdsec) - Caddy built with the CrowdSec HTTP bouncer, reproducible release binaries with build provenance (1 day ago)
+- [coopTilleuls/api-to-mcp](https://github.com/coopTilleuls/api-to-mcp) - API To MCP Project (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [soyuka/caddy-crowdsec](https://github.com/soyuka/caddy-crowdsec) ([caddy-v2.11.9-crowdsec-v0.15.2](https://github.com/soyuka/caddy-crowdsec/releases/tag/caddy-v2.11.9-crowdsec-v0.15.2), today) - Caddy built with the CrowdSec HTTP bouncer, reproducible release binaries with build provenance
-- [api-platform/core](https://github.com/api-platform/core) ([v4.3.24](https://github.com/api-platform/core/releases/tag/v4.3.24), today) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
-- [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.10](https://github.com/dunglas/mercure/releases/tag/v1.1.10), 6 days ago) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
+- [soyuka/caddy-crowdsec](https://github.com/soyuka/caddy-crowdsec) ([caddy-v2.11.9-crowdsec-v0.15.2](https://github.com/soyuka/caddy-crowdsec/releases/tag/caddy-v2.11.9-crowdsec-v0.15.2), 1 day ago) - Caddy built with the CrowdSec HTTP bouncer, reproducible release binaries with build provenance
+- [api-platform/core](https://github.com/api-platform/core) ([v4.3.24](https://github.com/api-platform/core/releases/tag/v4.3.24), 1 day ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.10](https://github.com/dunglas/mercure/releases/tag/v1.1.10), 1 week ago) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
 
 #### 📜 My recent [blog posts](https://soyuka.me)
 
