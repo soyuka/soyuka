@@ -8,9 +8,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.3](https://github.com/symfony/symfony/releases/tag/v8.2.3), today) - The Symfony PHP framework
 - [soyuka/caddy-crowdsec](https://github.com/soyuka/caddy-crowdsec) ([caddy-v2.11.9-crowdsec-v0.15.2](https://github.com/soyuka/caddy-crowdsec/releases/tag/caddy-v2.11.9-crowdsec-v0.15.2), 1 day ago) - Caddy built with the CrowdSec HTTP bouncer, reproducible release binaries with build provenance
 - [api-platform/core](https://github.com/api-platform/core) ([v4.3.24](https://github.com/api-platform/core/releases/tag/v4.3.24), 1 day ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
-- [dunglas/mercure](https://github.com/dunglas/mercure) ([v1.1.10](https://github.com/dunglas/mercure/releases/tag/v1.1.10), 1 week ago) - 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications
 
 #### 📜 My recent [blog posts](https://soyuka.me)
 
