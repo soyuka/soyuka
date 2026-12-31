@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (2 days ago)
+- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (today)
+- [coopTilleuls/api-to-mcp](https://github.com/coopTilleuls/api-to-mcp) - API To MCP Project (today)
 - [soyuka/caddy-crowdsec](https://github.com/soyuka/caddy-crowdsec) - Caddy built with the CrowdSec HTTP bouncer, reproducible release binaries with build provenance (2 days ago)
-- [coopTilleuls/api-to-mcp](https://github.com/coopTilleuls/api-to-mcp) - API To MCP Project (2 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
