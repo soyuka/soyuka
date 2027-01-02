@@ -2,15 +2,15 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (1 day ago)
-- [coopTilleuls/api-to-mcp](https://github.com/coopTilleuls/api-to-mcp) - API To MCP Project (1 day ago)
-- [soyuka/caddy-crowdsec](https://github.com/soyuka/caddy-crowdsec) - Caddy built with the CrowdSec HTTP bouncer, reproducible release binaries with build provenance (3 days ago)
+- [api-platform/core](https://github.com/api-platform/core) - The server component of API Platform: hypermedia and GraphQL APIs in minutes (2 days ago)
+- [coopTilleuls/api-to-mcp](https://github.com/coopTilleuls/api-to-mcp) - API To MCP Project (2 days ago)
+- [soyuka/caddy-crowdsec](https://github.com/soyuka/caddy-crowdsec) - Caddy built with the CrowdSec HTTP bouncer, reproducible release binaries with build provenance (4 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.3](https://github.com/symfony/symfony/releases/tag/v8.2.3), 2 days ago) - The Symfony PHP framework
-- [soyuka/caddy-crowdsec](https://github.com/soyuka/caddy-crowdsec) ([caddy-v2.11.9-crowdsec-v0.15.2](https://github.com/soyuka/caddy-crowdsec/releases/tag/caddy-v2.11.9-crowdsec-v0.15.2), 3 days ago) - Caddy built with the CrowdSec HTTP bouncer, reproducible release binaries with build provenance
-- [api-platform/core](https://github.com/api-platform/core) ([v4.3.24](https://github.com/api-platform/core/releases/tag/v4.3.24), 3 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.3](https://github.com/symfony/symfony/releases/tag/v8.2.3), 3 days ago) - The Symfony PHP framework
+- [soyuka/caddy-crowdsec](https://github.com/soyuka/caddy-crowdsec) ([caddy-v2.11.9-crowdsec-v0.15.2](https://github.com/soyuka/caddy-crowdsec/releases/tag/caddy-v2.11.9-crowdsec-v0.15.2), 4 days ago) - Caddy built with the CrowdSec HTTP bouncer, reproducible release binaries with build provenance
+- [api-platform/core](https://github.com/api-platform/core) ([v4.3.24](https://github.com/api-platform/core/releases/tag/v4.3.24), 4 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 
 #### 📜 My recent [blog posts](https://soyuka.me)
 
